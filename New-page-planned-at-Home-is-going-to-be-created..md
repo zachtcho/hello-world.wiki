@@ -1,0 +1,1 @@
+This is the new page planned at Home and created later.
